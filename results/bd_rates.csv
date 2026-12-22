@@ -1,0 +1,5 @@
+comparison,BD-rate %
+"Jacobian-RDO τ=1 vs SSE-RDO, all 7 rates",3.4
+"Jacobian-RDO τ=1 vs SSE-RDO, bases 16–64",-1.9
+"Jacobian-RDO τ=0.25 vs SSE-RDO, bases 16–64",-4.7
+"Jacobian-RDO τ=4.0 vs SSE-RDO, bases 16–64",-6.8
