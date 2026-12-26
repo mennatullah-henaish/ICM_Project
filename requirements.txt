@@ -1,0 +1,11 @@
+# Install PyTorch first from https://pytorch.org (choose the CPU or CUDA build for your machine):
+# torch
+# torchvision
+numpy
+scipy
+pillow
+pycocotools
+pandas
+matplotlib
+jupyter
+ipykernel
